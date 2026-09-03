@@ -1,0 +1,82 @@
+.container {
+    width: 100%;
+}
+header{
+    background-color: aliceblue;
+    color: aqua;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+}
+nav{
+    background-color: chartreuse;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+nav a{
+    text-decoration: none;
+    color:darkblue;
+    font-weight: bold;
+}
+nav a:hover{
+    color: rgb(255, 72, 188);
+}
+.layout{
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+main {
+    background-color: mediumslateblue;
+    padding: 20px;
+    border-radius: 15px;
+}
+article{
+    background-color: beige;
+    padding: 20px;
+    border-radius: 15px;
+}
+section{
+    background-color: rgba(0, 255, 255, 0.527);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+/*footer que esta en el main*/
+.main-footer{
+    background-color: gold;
+    padding: 10px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+/*Aside*/
+aside{
+    background-color: rgb(255, 128, 174);
+    padding: 20px;
+    border-radius: 15px;
+}
+aside section{
+    background-color: rgb(250, 247, 156);
+    margin-bottom: 10px;
+}
+/*footer de forma general*/
+.page-footer{
+    background-color: antiquewhite;
+    margin-top: 35px;
+    margin: 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 15px;
+}
